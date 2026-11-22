@@ -1,0 +1,524 @@
+{
+  "format": 2,
+  "kind": "weekly",
+  "since": "2026-11-16T07:11:29+09:00",
+  "until": "2026-11-23T07:54:13+09:00",
+  "repo": "utelecon/utelecon.github.io",
+  "old": {
+    "sha": "03b50cfc4c396ca7f73235e6e92ecb2c4af175ae",
+    "committedAt": "2026-11-15T23:39:15+09:00",
+    "node": "v24.22.3"
+  },
+  "new": {
+    "sha": "a3694c6f7650f0db8e2cb380af477507a339751c",
+    "committedAt": "2026-11-20T21:04:19+09:00",
+    "node": "v24.22.3"
+  },
+  "toolSha": "ccd1512c24669a82db7b82ff64fc0eec75b8a2d7",
+  "sharedContentMinPages": 5,
+  "generatedAt": "2026-11-22T22:59:38.532Z",
+  "warnings": [],
+  "counts": {
+    "pages": 21,
+    "sharedContent": 0,
+    "chrome": 0,
+    "assets": 126,
+    "files": 0,
+    "redirects": 0
+  },
+  "pages": [
+    {
+      "key": "/docs/",
+      "title": "各種方針等",
+      "file": "pages/docs.md",
+      "ja": {
+        "path": "/docs/",
+        "state": "modified",
+        "oldSource": "src/pages/docs/index.md",
+        "newSource": "src/pages/docs/index.md"
+      },
+      "en": {
+        "path": "/en/docs/",
+        "state": "modified",
+        "oldSource": "src/pages/en/docs/index.md",
+        "newSource": "src/pages/en/docs/index.md"
+      }
+    },
+    {
+      "key": "/docs/dics-terms/",
+      "title": "全学共通に提供しているクラウドサービスの利用にあたっての注意事項",
+      "file": "pages/docs__dics-terms.md",
+      "ja": {
+        "path": "/docs/dics-terms/",
+        "state": "modified",
+        "oldSource": "src/pages/docs/dics-terms.md",
+        "newSource": "src/pages/docs/dics-terms.md"
+      },
+      "en": {
+        "path": "/en/docs/dics-terms/",
+        "state": "modified",
+        "oldSource": "src/pages/en/docs/dics-terms.md",
+        "newSource": "src/pages/en/docs/dics-terms.md"
+      }
+    },
+    {
+      "key": "/gen-ai/",
+      "title": "生成AI利活用ハンドブック",
+      "file": "pages/gen-ai.md",
+      "ja": {
+        "path": "/gen-ai/",
+        "state": "modified",
+        "oldSource": "src/pages/gen-ai/index.md",
+        "newSource": "src/pages/gen-ai/index.md"
+      },
+      "en": {
+        "path": "/en/gen-ai/",
+        "state": "added",
+        "oldSource": null,
+        "newSource": "src/pages/en/gen-ai/index.md"
+      }
+    },
+    {
+      "key": "/gen-ai/basics/",
+      "title": "生成AIとは",
+      "file": "pages/gen-ai__basics.md",
+      "ja": {
+        "path": "/gen-ai/basics/",
+        "state": "modified",
+        "oldSource": "src/pages/gen-ai/basics/index.md",
+        "newSource": "src/pages/gen-ai/basics/index.md"
+      },
+      "en": {
+        "path": "/en/gen-ai/basics/",
+        "state": "added",
+        "oldSource": null,
+        "newSource": "src/pages/en/gen-ai/basics/index.md"
+      }
+    },
+    {
+      "key": "/gen-ai/basics/ask/",
+      "title": "AIと対話する",
+      "file": "pages/gen-ai__basics__ask.md",
+      "ja": {
+        "path": "/gen-ai/basics/ask/",
+        "state": "modified",
+        "oldSource": "src/pages/gen-ai/basics/ask.md",
+        "newSource": "src/pages/gen-ai/basics/ask.md"
+      },
+      "en": {
+        "path": "/en/gen-ai/basics/ask/",
+        "state": "added",
+        "oldSource": null,
+        "newSource": "src/pages/en/gen-ai/basics/ask.md"
+      }
+    },
+    {
+      "key": "/gen-ai/basics/input-output-files/",
+      "title": "ファイルを読ませる・出力させる",
+      "file": "pages/gen-ai__basics__input-output-files.md",
+      "ja": {
+        "path": "/gen-ai/basics/input-output-files/",
+        "state": "modified",
+        "oldSource": "src/pages/gen-ai/basics/input-output-files.md",
+        "newSource": "src/pages/gen-ai/basics/input-output-files.md"
+      },
+      "en": {
+        "path": "/en/gen-ai/basics/input-output-files/",
+        "state": "added",
+        "oldSource": null,
+        "newSource": "src/pages/en/gen-ai/basics/input-output-files.md"
+      }
+    },
+    {
+      "key": "/gen-ai/basics/private-mode/",
+      "title": "プライベートモード",
+      "file": "pages/gen-ai__basics__private-mode.md",
+      "ja": {
+        "path": "/gen-ai/basics/private-mode/",
+        "state": "modified",
+        "oldSource": "src/pages/gen-ai/basics/private-mode.md",
+        "newSource": "src/pages/gen-ai/basics/private-mode.md"
+      },
+      "en": {
+        "path": "/en/gen-ai/basics/private-mode/",
+        "state": "added",
+        "oldSource": null,
+        "newSource": "src/pages/en/gen-ai/basics/private-mode.md"
+      }
+    },
+    {
+      "key": "/gen-ai/basics/responsible-use/",
+      "title": "責任あるAI利用",
+      "file": "pages/gen-ai__basics__responsible-use.md",
+      "ja": {
+        "path": "/gen-ai/basics/responsible-use/",
+        "state": "modified",
+        "oldSource": "src/pages/gen-ai/basics/responsible-use.md",
+        "newSource": "src/pages/gen-ai/basics/responsible-use.md"
+      },
+      "en": {
+        "path": "/en/gen-ai/basics/responsible-use/",
+        "state": "added",
+        "oldSource": null,
+        "newSource": "src/pages/en/gen-ai/basics/responsible-use.md"
+      }
+    },
+    {
+      "key": "/gen-ai/basics/share-conversations/",
+      "title": "AIとの会話を共有する",
+      "file": "pages/gen-ai__basics__share-conversations.md",
+      "ja": {
+        "path": "/gen-ai/basics/share-conversations/",
+        "state": "modified",
+        "oldSource": "src/pages/gen-ai/basics/share-conversations.md",
+        "newSource": "src/pages/gen-ai/basics/share-conversations.md"
+      },
+      "en": {
+        "path": "/en/gen-ai/basics/share-conversations/",
+        "state": "added",
+        "oldSource": null,
+        "newSource": "src/pages/en/gen-ai/basics/share-conversations.md"
+      }
+    },
+    {
+      "key": "/gen-ai/education/ai-use-policy-levels/",
+      "title": "授業課題・取り組みにおけるAI利用範囲の類型と表示",
+      "file": "pages/gen-ai__education__ai-use-policy-levels.md",
+      "ja": {
+        "path": "/gen-ai/education/ai-use-policy-levels/",
+        "state": "unchanged",
+        "oldSource": "src/pages/gen-ai/education/ai-use-policy-levels.md",
+        "newSource": "src/pages/gen-ai/education/ai-use-policy-levels.md"
+      },
+      "en": {
+        "path": "/en/gen-ai/education/ai-use-policy-levels/",
+        "state": "modified",
+        "oldSource": "src/pages/en/gen-ai/education/ai-use-policy-levels.md",
+        "newSource": "src/pages/en/gen-ai/education/ai-use-policy-levels.md"
+      }
+    },
+    {
+      "key": "/gen-ai/security/",
+      "title": "情報セキュリティと情報漏洩リスク",
+      "file": "pages/gen-ai__security.md",
+      "ja": {
+        "path": "/gen-ai/security/",
+        "state": "unchanged",
+        "oldSource": "src/pages/gen-ai/security/index.md",
+        "newSource": "src/pages/gen-ai/security/index.md"
+      },
+      "en": {
+        "path": "/en/gen-ai/security/",
+        "state": "added",
+        "oldSource": null,
+        "newSource": "src/pages/en/gen-ai/security/index.md"
+      }
+    },
+    {
+      "key": "/matlab/",
+      "title": "UTokyo MATLAB Campus-Wide License",
+      "file": "pages/matlab.md",
+      "ja": {
+        "path": "/matlab/",
+        "state": "modified",
+        "oldSource": "src/pages/matlab/index.md",
+        "newSource": "src/pages/matlab/index.md"
+      },
+      "en": {
+        "path": "/en/matlab/",
+        "state": "modified",
+        "oldSource": "src/pages/en/matlab/index.md",
+        "newSource": "src/pages/en/matlab/index.md"
+      }
+    },
+    {
+      "key": "/sitemap/",
+      "title": "サイトマップ",
+      "file": "pages/sitemap.md",
+      "ja": {
+        "path": "/sitemap/",
+        "state": "modified",
+        "oldSource": "src/pages/sitemap/index.mdx",
+        "newSource": "src/pages/sitemap/index.mdx"
+      },
+      "en": {
+        "path": "/en/sitemap/",
+        "state": "modified",
+        "oldSource": "src/pages/en/sitemap/index.mdx",
+        "newSource": "src/pages/en/sitemap/index.mdx"
+      }
+    },
+    {
+      "key": "/slack/",
+      "title": "UTokyo Slack",
+      "file": "pages/slack.md",
+      "ja": {
+        "path": "/slack/",
+        "state": "modified",
+        "oldSource": "src/pages/slack/index.mdx",
+        "newSource": "src/pages/slack/index.mdx"
+      },
+      "en": {
+        "path": "/en/slack/",
+        "state": "modified",
+        "oldSource": "src/pages/en/slack/index.mdx",
+        "newSource": "src/pages/en/slack/index.mdx"
+      }
+    },
+    {
+      "key": "/slido/",
+      "title": "Slido",
+      "file": "pages/slido.md",
+      "ja": {
+        "path": "/slido/",
+        "state": "modified",
+        "oldSource": "src/pages/slido/index.md",
+        "newSource": "src/pages/slido/index.md"
+      },
+      "en": {
+        "path": "/en/slido/",
+        "state": "modified",
+        "oldSource": "src/pages/en/slido/index.md",
+        "newSource": "src/pages/en/slido/index.md"
+      }
+    },
+    {
+      "key": "/utokyo_account/ident-myna/",
+      "title": "UTokyo Account 本人確認サービス",
+      "file": "pages/utokyo_account__ident-myna.md",
+      "ja": {
+        "path": "/utokyo_account/ident-myna/",
+        "state": "modified",
+        "oldSource": "src/pages/utokyo_account/ident-myna/index.mdx",
+        "newSource": "src/pages/utokyo_account/ident-myna/index.mdx"
+      },
+      "en": {
+        "path": "/en/utokyo_account/ident-myna/",
+        "state": "modified",
+        "oldSource": "src/pages/en/utokyo_account/ident-myna/index.mdx",
+        "newSource": "src/pages/en/utokyo_account/ident-myna/index.mdx"
+      }
+    },
+    {
+      "key": "/webex/",
+      "title": "Webex",
+      "file": "pages/webex.md",
+      "ja": {
+        "path": "/webex/",
+        "state": "modified",
+        "oldSource": "src/pages/webex/index.md",
+        "newSource": "src/pages/webex/index.md"
+      },
+      "en": {
+        "path": "/en/webex/",
+        "state": "modified",
+        "oldSource": "src/pages/en/webex/index.md",
+        "newSource": "src/pages/en/webex/index.md"
+      }
+    },
+    {
+      "key": "/zoom/",
+      "title": "Zoom",
+      "file": "pages/zoom.md",
+      "ja": {
+        "path": "/zoom/",
+        "state": "modified",
+        "oldSource": "src/pages/zoom/index.mdx",
+        "newSource": "src/pages/zoom/index.mdx"
+      },
+      "en": {
+        "path": "/en/zoom/",
+        "state": "modified",
+        "oldSource": "src/pages/en/zoom/index.mdx",
+        "newSource": "src/pages/en/zoom/index.mdx"
+      }
+    },
+    {
+      "key": "/zoom/create_room/",
+      "title": "Zoomミーティングを作成する",
+      "file": "pages/zoom__create_room.md",
+      "ja": {
+        "path": "/zoom/create_room/",
+        "state": "unchanged",
+        "oldSource": "src/pages/zoom/create_room/index.md",
+        "newSource": "src/pages/zoom/create_room/index.md"
+      },
+      "en": {
+        "path": "/en/zoom/create_room/",
+        "state": "modified",
+        "oldSource": "src/pages/en/zoom/create_room/index.md",
+        "newSource": "src/pages/en/zoom/create_room/index.md"
+      }
+    },
+    {
+      "key": "/zoom/create_room/registration/",
+      "title": "Zoomミーティングで参加希望者に登録を求める",
+      "file": "pages/zoom__create_room__registration.md",
+      "ja": {
+        "path": "/zoom/create_room/registration/",
+        "state": "unchanged",
+        "oldSource": "src/pages/zoom/create_room/registration/index.mdx",
+        "newSource": "src/pages/zoom/create_room/registration/index.mdx"
+      },
+      "en": {
+        "path": "/en/zoom/create_room/registration/",
+        "state": "modified",
+        "oldSource": "src/pages/en/zoom/create_room/registration/index.md",
+        "newSource": "src/pages/en/zoom/create_room/registration/index.md"
+      }
+    },
+    {
+      "key": "/zoom/usage/participants/",
+      "title": "Zoom 参加者一覧表示",
+      "file": "pages/zoom__usage__participants.md",
+      "ja": {
+        "path": "/zoom/usage/participants/",
+        "state": "unchanged",
+        "oldSource": "src/pages/zoom/usage/participants/index.md",
+        "newSource": "src/pages/zoom/usage/participants/index.md"
+      },
+      "en": {
+        "path": "/en/zoom/usage/participants/",
+        "state": "added",
+        "oldSource": null,
+        "newSource": "src/pages/en/zoom/usage/participants/index.md"
+      }
+    }
+  ],
+  "sharedContent": [],
+  "chrome": [],
+  "assets": {
+    "added": [
+      "_astro/ChangeToRegister.BTi5bhMn_EY0MM.webp",
+      "_astro/DeadlineCheckOn.BmsonCzS_P3TRF.webp",
+      "_astro/DeadlineChooseMeeting.rMK5lTXG_Z2fklch.webp",
+      "_astro/DeadlineEditOption.QDtw_hLw_Z6GOcM.webp",
+      "_astro/DeadlineRegisterTab.CjLSXESA_54wwp.webp",
+      "_astro/DesignBrandingTab.CxisLXqC_dUQVi.webp",
+      "_astro/DesignChooseMeeting.CKJZ-C80_Z2iWARG.webp",
+      "_astro/FormChooseMeeting.DGntoPID_ZbilUY.webp",
+      "_astro/FormEditOption.DeE-zzL6_MhmHb.webp",
+      "_astro/FormQuestionnaireAddOriginal.CM7C0L4I_10acXj.webp",
+      "_astro/FormQuestionnaireOriginalQuestionSave.Bs2g4ZPm_Z1vmYdC.webp",
+      "_astro/FormQuestionnaireOriginalQuestion_new.DR6_fKEd_eanWc.webp",
+      "_astro/FormQuestionnaireTab.C6CbKoGM_ZQubLB.webp",
+      "_astro/FormRegisterTab.DAsLa9Fg_1nkXVg.webp",
+      "_astro/ManualAccepted.C4u37xAd_Z1NEe8v.webp",
+      "_astro/ManualApplied.q1mi2K1o_ZJSS1f.webp",
+      "_astro/ManualChooseMeeting.D1WfgyWI_2jryhc.webp",
+      "_astro/ManualEditOption.BFqywFk__1pKE6r.webp",
+      "_astro/ManualEditSelect.HwhtsHTs_qxXWq.webp",
+      "_astro/ManualManage.GNBlMW-M_FwrBE.webp",
+      "_astro/ManualRegisterTab.kPqEw4av_2p9xCb.webp",
+      "_astro/ManualRejected.OvZbzcPM_2vCX7r.webp",
+      "_astro/ManualRejectedList.CCN2MD9H_1O8zqr.webp",
+      "_astro/ManualRejectedMessage.B3eB0HEc_Z1wAV3b.webp",
+      "_astro/MustRegisterCheckOn.DawXECKf_1wa7sH.webp",
+      "_astro/OnlyVerifiedUserCheckOn.GmlqQAYt_ZKRUF9.webp",
+      "_astro/OnlyVerifiedUserDomain.DAoR7Gam_Z1whx72.webp",
+      "_astro/RegisterLink.lyocqXj4_ZGT1OA.webp",
+      "_astro/RegistrationForm_new.L7HqJirO_2n9hkc.webp",
+      "_astro/RegularChangeToRegister.DuFd_APX_ZPiR8s.webp",
+      "_astro/RegularEditButton.Ym8McHXs_Z2gYbde.webp",
+      "_astro/RegularWholeMeeting.DnTcwrrq_zIRO2.webp",
+      "_astro/ResendMailChooseMeeting.B--v3y73_Z11h8tD.webp",
+      "_astro/ResendMailRegisterTab.CYZEa9dy_ZBqTHU.webp",
+      "_astro/ResendMailResend.CbM6gQKf_CdM13.webp",
+      "_astro/ResendMailShowList.xbw92Y6r_Z2w1Imu.webp",
+      "_astro/ViewChooseMeeting.ZufnMCBS_G5aAH.webp",
+      "_astro/ViewManage.BZs1FUAI_1O2jv7.webp",
+      "_astro/ViewManage.CqtKJhQ5_Z1yQNUo.webp",
+      "_astro/ViewRegisterTab.BxKJu1Wl_Z18qI3e.webp",
+      "_astro/ViewReportDownload.DdXiThmH_EQkpd.webp",
+      "_astro/ViewReportMeeting.UhxZbOJi_Z1ztX3j.webp",
+      "_astro/ViewReportQueue.Dj8Y8t0O_EBpdI.webp",
+      "_astro/ViewReportStatus.vzwLLFOi_LV4kr.webp",
+      "_astro/ViewReportWho.h2877HMK_ZXCSTo.webp",
+      "_astro/ZoomMeetingPage.CFueVufJ_Z1PSbPC.webp",
+      "_astro/ai_L1.Y93Lk9mc.svg",
+      "_astro/ai_L1.Y93Lk9mc_zfJgM.svg",
+      "_astro/ai_L2.ClkFe0PQ.svg",
+      "_astro/ai_L2.ClkFe0PQ_zfJgM.svg",
+      "_astro/ai_L3.CokYZPIJ.svg",
+      "_astro/ai_L3.CokYZPIJ_zfJgM.svg",
+      "_astro/ai_L4.Cp_XHEHe.svg",
+      "_astro/ai_L4.Cp_XHEHe_zfJgM.svg",
+      "_astro/ai_L5.CmJZx6pp.svg",
+      "_astro/ai_L5.CmJZx6pp_zfJgM.svg",
+      "_astro/ai_L6.B9aUWUq_.svg",
+      "_astro/ai_L6.B9aUWUq__zfJgM.svg",
+      "_astro/ai_L7.BF1XKyUn.svg",
+      "_astro/ai_L7.BF1XKyUn_zfJgM.svg",
+      "_astro/confirmation.kESqtEF5_Z97gL1.webp",
+      "_astro/host-tool-details.3M1whblf_Zffvx3.webp",
+      "_astro/host-tool.BHPyes5n_2gzqd2.webp",
+      "_astro/invitation-copy-detail.CwF8dQIy_Z1DWncu.webp",
+      "_astro/invitation-copy.DbPTZp7c_Z1lKzjO.webp",
+      "_astro/invitation.CV_3GB2A_Z1dcPoc.webp",
+      "_astro/meeting-menu.CAi02bG__Z2p9VyK.webp",
+      "_astro/myprofile-menu-open.an2Z0Tab_Z2gidEy.webp",
+      "_astro/myprofile.fPDfbyRK_ZUCwYe.webp",
+      "_astro/options.CecNrILJ_OJVby.webp",
+      "_astro/panel-details.Vi8Ci0DA_1KgDOE.webp",
+      "_astro/panel.T5erAmJE_1A9h1I.webp",
+      "_astro/schedule-save.CpLr14D7_yYdGQ.webp",
+      "_astro/schedule.CXmGrgbJ_qJqMV.webp",
+      "_astro/settings-meeting.BvKZWCP9_Z1fXDkK.webp",
+      "_astro/settings.Dc3Eg6dJ_Z1y7Bjq.webp"
+    ],
+    "removed": [
+      "_astro/10_meetingtab.BaZseoRn_18EHLW.webp",
+      "_astro/1_myprofile.B6UwI7A3_1rp24f.webp",
+      "_astro/2_select-schedule.CM0ROp45_1QsR1T.webp",
+      "_astro/3_schedule-meeting.tSPNLERe_mj37K.webp",
+      "_astro/4_select-save.BaMZnWVJ_27df3r.webp",
+      "_astro/5_meeting-detail.CcssWHgL_1AiRnR.webp",
+      "_astro/6_invitelink.Cplpl3Ak_Z12S22c.webp",
+      "_astro/7_copylink.CemOJhtn_Gwqw8.webp",
+      "_astro/8_cppymeetinginvitation.8pGcJ-U__ZO7I5D.webp",
+      "_astro/9_opensetting.BONbHums_235x60.webp",
+      "_astro/ChangeToRegister.fwAgSJpA_Z232JpJ.webp",
+      "_astro/DeadlineCheckOn.DFyW36hU_ZM0DJe.webp",
+      "_astro/DeadlineChooseMeeting.s1xgTjT4_ZbKROA.webp",
+      "_astro/DeadlineEditOption.CCznKlIj_Z2ujhUU.webp",
+      "_astro/DesignBrandingTab.CgmB3_cD_15oENg.webp",
+      "_astro/DesignChooseMeeting.BQETwbxd_Z2hxlb8.webp",
+      "_astro/FormChooseMeeting.Vsgi4ZRs_ZGONlp.webp",
+      "_astro/FormEditOption.Dx_1mkxK_Z1bjAoo.webp",
+      "_astro/FormQuestionnaireAddOriginal.Dq8sC59a_23PQ31.webp",
+      "_astro/FormQuestionnaireOriginalQuestionSave.Cc0aiyU3_Z21nwjS.webp",
+      "_astro/FormQuestionnaireOriginalQuestion_new.DhN4bCqu_Z1vhRDA.webp",
+      "_astro/FormQuestionnaireTab.BI7j7fIQ_Z21HXeB.webp",
+      "_astro/FormRegisterTab.BUbB2Cn6_ZDgALf.webp",
+      "_astro/ManualAccepted.CP2PCUyO_2fV2Xs.webp",
+      "_astro/ManualApplied.Da8yynGs_Z1QR4UR.webp",
+      "_astro/ManualChooseMeeting.BTema80d_ZY89Ve.webp",
+      "_astro/ManualEditOption.h8teTdgB_ZmShTK.webp",
+      "_astro/ManualManage.CYKIsP1g_1fMWV6.webp",
+      "_astro/ManualRejected.B2xYy7aJ_1bnLNi.webp",
+      "_astro/ManualRejectedList.CIfEzdHi_1qjm0r.webp",
+      "_astro/ManualRejectedMessage.DbmY9ixR_Z12FxMJ.webp",
+      "_astro/MustRegisterCheckOn.guapEOM2_vuCQh.webp",
+      "_astro/OnlyVerifiedUserCheckOn.DNdftpf__Z1oEjJd.webp",
+      "_astro/OnlyVerifiedUserDomain.CsZ7lCJt_14lU19.webp",
+      "_astro/RegisterLink.BDCZxvKI_212bMl.webp",
+      "_astro/RegistrationForm_new.RPN5qeq__Z2jHRWl.webp",
+      "_astro/RegularChangeToRegister.DhIQvRS1_qKzYC.webp",
+      "_astro/RegularChooseMeeting.AlOuBhx__Z2oH0o4.webp",
+      "_astro/RegularEditButton.CS6AKZfX_Z2gwlzL.webp",
+      "_astro/ResendMailChooseMeeting.BKEfctAr_ZTSTJe.webp",
+      "_astro/ResendMailResend.DO869VoK_ZkB5B7.webp",
+      "_astro/ResendMailShowList.cV694QjR_1BLWwm.webp",
+      "_astro/ViewChooseMeeting.v-XdK8oK_Z2hLK7f.webp",
+      "_astro/ViewManage.CJHvFEZs_zekTS.webp",
+      "_astro/ViewManage.ddAgintM_Z8TM9P.webp",
+      "_astro/ViewReportMeeting.BZ_SXV4H_ZSxios.webp",
+      "_astro/ViewReportMenu.Yp2oG25T_Z1frPrK.webp",
+      "_astro/ViewReportSelect.DQAD1qXu_1XlVb2.webp",
+      "_astro/ViewReportStatus.Dj180DXm_U0Vnm.webp",
+      "_astro/ViewReportWho.BvBiW2cv_Zpee0.webp"
+    ]
+  },
+  "files": [],
+  "redirects": []
+}
