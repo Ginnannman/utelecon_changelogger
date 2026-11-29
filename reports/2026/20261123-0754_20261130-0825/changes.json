@@ -1,0 +1,342 @@
+{
+  "format": 2,
+  "kind": "weekly",
+  "since": "2026-11-23T07:54:13+09:00",
+  "until": "2026-11-30T08:25:29+09:00",
+  "repo": "utelecon/utelecon.github.io",
+  "old": {
+    "sha": "a3694c6f7650f0db8e2cb380af477507a339751c",
+    "committedAt": "2026-11-20T21:04:19+09:00",
+    "node": "v24.22.3"
+  },
+  "new": {
+    "sha": "1eaff13dcea8dc557e34c6a114a46544b335085e",
+    "committedAt": "2026-11-29T20:08:30+09:00",
+    "node": "v24.22.3"
+  },
+  "toolSha": "67fae287edd189dfb6a4af8b896cc21ca69a829b",
+  "sharedContentMinPages": 5,
+  "generatedAt": "2026-11-29T23:30:00.492Z",
+  "warnings": [],
+  "counts": {
+    "pages": 11,
+    "sharedContent": 0,
+    "chrome": 0,
+    "assets": 114,
+    "files": 0,
+    "redirects": 0
+  },
+  "pages": [
+    {
+      "key": "/newsletter/archives/",
+      "title": "uteleconメールマガジン バックナンバー",
+      "file": "pages/newsletter__archives.md",
+      "ja": {
+        "path": "/newsletter/archives/",
+        "state": "modified",
+        "oldSource": "src/pages/newsletter/archives/index.mdx",
+        "newSource": "src/pages/newsletter/archives/index.mdx"
+      },
+      "en": {
+        "path": "/en/newsletter/archives/",
+        "state": "absent",
+        "oldSource": null,
+        "newSource": null
+      }
+    },
+    {
+      "key": "/newsletter/archives/20261126/",
+      "title": "vol.8",
+      "file": "pages/newsletter__archives__20261126.md",
+      "ja": {
+        "path": "/newsletter/archives/20261126/",
+        "state": "added",
+        "oldSource": null,
+        "newSource": "src/pages/newsletter/archives/20261126/index.md"
+      },
+      "en": {
+        "path": "/en/newsletter/archives/20261126/",
+        "state": "absent",
+        "oldSource": null,
+        "newSource": null
+      }
+    },
+    {
+      "key": "/oc/",
+      "title": "大学生活に必要な情報システムの準備について（新入生向け）",
+      "file": "pages/oc.md",
+      "ja": {
+        "path": "/oc/",
+        "state": "modified",
+        "oldSource": "src/pages/oc/index.mdx",
+        "newSource": "src/pages/oc/index.mdx"
+      },
+      "en": {
+        "path": "/en/oc/",
+        "state": "unchanged",
+        "oldSource": "src/pages/en/oc/index.mdx",
+        "newSource": "src/pages/en/oc/index.mdx"
+      }
+    },
+    {
+      "key": "/research_computing/mdx/",
+      "title": "mdx とは",
+      "file": "pages/research_computing__mdx.md",
+      "ja": {
+        "path": "/research_computing/mdx/",
+        "state": "modified",
+        "oldSource": "src/pages/research_computing/mdx/index.mdx",
+        "newSource": "src/pages/research_computing/mdx/index.mdx"
+      },
+      "en": {
+        "path": "/en/research_computing/mdx/",
+        "state": "absent",
+        "oldSource": null,
+        "newSource": null
+      }
+    },
+    {
+      "key": "/research_computing/utokyo_azure/faq/usage/",
+      "title": "請求の確認方法：UTokyo Azure",
+      "file": "pages/research_computing__utokyo_azure__faq__usage.md",
+      "ja": {
+        "path": "/research_computing/utokyo_azure/faq/usage/",
+        "state": "modified",
+        "oldSource": "src/pages/research_computing/utokyo_azure/faq/usage.mdx",
+        "newSource": "src/pages/research_computing/utokyo_azure/faq/usage.mdx"
+      },
+      "en": {
+        "path": "/en/research_computing/utokyo_azure/faq/usage/",
+        "state": "added",
+        "oldSource": null,
+        "newSource": "src/pages/en/research_computing/utokyo_azure/faq/usage.mdx"
+      }
+    },
+    {
+      "key": "/sitemap/",
+      "title": "サイトマップ",
+      "file": "pages/sitemap.md",
+      "ja": {
+        "path": "/sitemap/",
+        "state": "modified",
+        "oldSource": "src/pages/sitemap/index.mdx",
+        "newSource": "src/pages/sitemap/index.mdx"
+      },
+      "en": {
+        "path": "/en/sitemap/",
+        "state": "modified",
+        "oldSource": "src/pages/en/sitemap/index.mdx",
+        "newSource": "src/pages/en/sitemap/index.mdx"
+      }
+    },
+    {
+      "key": "/support/on-site/",
+      "title": "対面で相談する",
+      "file": "pages/support__on-site.md",
+      "ja": {
+        "path": "/support/on-site/",
+        "state": "modified",
+        "oldSource": "src/pages/support/on-site.md",
+        "newSource": "src/pages/support/on-site.md"
+      },
+      "en": {
+        "path": "/en/support/on-site/",
+        "state": "modified",
+        "oldSource": "src/pages/en/support/on-site.md",
+        "newSource": "src/pages/en/support/on-site.md"
+      }
+    },
+    {
+      "key": "/zoom/create_room/auth/",
+      "title": "Zoomミーティングで参加時に認証を求める",
+      "file": "pages/zoom__create_room__auth.md",
+      "ja": {
+        "path": "/zoom/create_room/auth/",
+        "state": "modified",
+        "oldSource": "src/pages/zoom/create_room/auth/index.mdx",
+        "newSource": "src/pages/zoom/create_room/auth/index.mdx"
+      },
+      "en": {
+        "path": "/en/zoom/create_room/auth/",
+        "state": "modified",
+        "oldSource": "src/pages/en/zoom/create_room/auth/index.mdx",
+        "newSource": "src/pages/en/zoom/create_room/auth/index.mdx"
+      }
+    },
+    {
+      "key": "/zoom/create_room/waiting_room/",
+      "title": "Zoomミーティングで待機室を設定する",
+      "file": "pages/zoom__create_room__waiting_room.md",
+      "ja": {
+        "path": "/zoom/create_room/waiting_room/",
+        "state": "modified",
+        "oldSource": "src/pages/zoom/create_room/waiting_room/index.md",
+        "newSource": "src/pages/zoom/create_room/waiting_room/index.md"
+      },
+      "en": {
+        "path": "/en/zoom/create_room/waiting_room/",
+        "state": "modified",
+        "oldSource": "src/pages/en/zoom/create_room/waiting_room/index.md",
+        "newSource": "src/pages/en/zoom/create_room/waiting_room/index.md"
+      }
+    },
+    {
+      "key": "/zoom/misc/app/",
+      "title": "Zoomのアプリの機能と使い方について",
+      "file": "pages/zoom__misc__app.md",
+      "ja": {
+        "path": "/zoom/misc/app/",
+        "state": "modified",
+        "oldSource": "src/pages/zoom/misc/app/index.mdx",
+        "newSource": "src/pages/zoom/misc/app/index.mdx"
+      },
+      "en": {
+        "path": "/en/zoom/misc/app/",
+        "state": "unchanged",
+        "oldSource": "src/pages/en/zoom/misc/app/index.mdx",
+        "newSource": "src/pages/en/zoom/misc/app/index.mdx"
+      }
+    },
+    {
+      "key": "/zoom/misc/edit_meeting/",
+      "title": "Zoomミーティングの編集と管理",
+      "file": "pages/zoom__misc__edit_meeting.md",
+      "ja": {
+        "path": "/zoom/misc/edit_meeting/",
+        "state": "modified",
+        "oldSource": "src/pages/zoom/misc/edit_meeting/index.md",
+        "newSource": "src/pages/zoom/misc/edit_meeting/index.md"
+      },
+      "en": {
+        "path": "/en/zoom/misc/edit_meeting/",
+        "state": "modified",
+        "oldSource": "src/pages/en/zoom/misc/edit_meeting/index.md",
+        "newSource": "src/pages/en/zoom/misc/edit_meeting/index.md"
+      }
+    }
+  ],
+  "sharedContent": [],
+  "chrome": [],
+  "assets": {
+    "added": [
+      "_astro/ZoomApps_audio.eoVH_l8x_2tf0PJ.webp",
+      "_astro/ZoomApps_changedevice.Cq1ikhIk_ZmNVxl.webp",
+      "_astro/ZoomApps_copylink.DQ-iaNte_ZTojns.webp",
+      "_astro/ZoomApps_copylink_meetinginfo1.B0nz8kWg_220j9s.webp",
+      "_astro/ZoomApps_copylink_meetinginfo2.C9HX5cah_OzwiI.webp",
+      "_astro/ZoomApps_copylink_meetinginfo3.pfuIla80_Z16YwF6.webp",
+      "_astro/ZoomApps_download_mac.DBEA5gnI_ZQIgxz.webp",
+      "_astro/ZoomApps_download_web.B-GSdPe__Z2j4oTl.webp",
+      "_astro/ZoomApps_download_windows.BPdNf_AN_ZWg1W6.webp",
+      "_astro/ZoomApps_installed.BaZrgk4x_Z1OhLCn.webp",
+      "_astro/ZoomApps_newmeeting.kbhC1Cvz_ZuLDoi.webp",
+      "_astro/ZoomApps_schedule.CY_HhLW2_1ARCKq.webp",
+      "_astro/ZoomApps_schedule_check.DvONMjHE_Z1cvP1A.webp",
+      "_astro/ZoomApps_schedule_detail.BuBPAm5t_Z28ko3p.webp",
+      "_astro/ZoomApps_schedule_invitation.OBuA2VCX_ZjC9Oy.webp",
+      "_astro/ZoomApps_schedule_remind.Dtwf9KIk_OFYmO.webp",
+      "_astro/ZoomApps_schedule_remind2.DlN_mjXd_U8VW9.webp",
+      "_astro/ZoomApps_setting.zpskKzki_ZTsYby.webp",
+      "_astro/ZoomApps_updatable.B9bNH3rY_1U0s7Q.webp",
+      "_astro/ZoomApps_updatecheck_1.DtBNAj4M_1fLwax.webp",
+      "_astro/ZoomApps_updatecheck_2.B8RHb3Yg_2jFvsj.webp",
+      "_astro/delete-recent.C20pg0Wq_ZGMgMU.webp",
+      "_astro/delete-recent.CfER-y9W_1Yp0ey.webp",
+      "_astro/delete-recover.CLqZ-bH__1lyHNV.webp",
+      "_astro/delete-recover.ea-tMzfh_1tL6dt.webp",
+      "_astro/delete.DPoKEUyj_1X0nDl.webp",
+      "_astro/delete.Da3Z3joY_ZMkxOa.webp",
+      "_astro/edit-app.CzJF3Ekd_Bblv5.webp",
+      "_astro/edit-app.u3oWt5QN_dK9z6.webp",
+      "_astro/edit-bulk.CFsO8-Ja_Zt7Y0p.webp",
+      "_astro/edit-bulk.ChPlaRFX_FzagM.webp",
+      "_astro/edit.BwnBaJMX_2j6hA6.webp",
+      "_astro/edit.D8BTqFoX_1eKQg2.webp",
+      "_astro/how-to-enter-delete.CYSI0dLb_Z2WoVf.webp",
+      "_astro/how-to-enter-delete.Ck1CupoX_ZN13la.webp",
+      "_astro/how-to-enter-edit.BKpXkGcI_b0rvb.webp",
+      "_astro/how-to-enter-edit.D4dbWUQ1_Z2uf2L9.webp",
+      "_astro/how-to-enter-manage.BJevw3hJ_1awgnn.webp",
+      "_astro/how-to-enter-manage.BKY6RM1B_Z2ifJR5.webp",
+      "_astro/manage.BZjrzzIB_Bahwd.webp",
+      "_astro/manage.Bxf1U1SJ_2edGHg.webp",
+      "_astro/waiting_roomEN1.Yl-IJtHd_Z1eAOIY.webp",
+      "_astro/waiting_roomEN2.XxOno0vL_PXWP.webp",
+      "_astro/waiting_roomEN3.BDlK5X0c_1SmUBt.webp",
+      "_astro/waiting_roomEN4.DngxwrFS_Z1V2kqe.webp",
+      "_astro/waitingroom_01.D7WdkmR-_1xEluj.webp",
+      "_astro/waitingroom_02.BOa9FYi5_2i8mT1.webp",
+      "_astro/waitingroom_03.DmYxcIoW_ZURphc.webp",
+      "_astro/waitingroom_04.oEO7IcXd_Z1MnfD6.webp",
+      "_astro/zoom_auth_meeting_edit.BIubiRgp_1eNeH7.webp",
+      "_astro/zoom_auth_meeting_edit.DClam2kp_ZagNhA.webp",
+      "_astro/zoom_auth_meeting_page.DGeswppd_1vfed3.webp",
+      "_astro/zoom_auth_meeting_page.DO2ysyFp_Z1gOs4Y.webp",
+      "_astro/zoom_auth_meeting_security.BiIK9Jfu_ZiFOiK.webp",
+      "_astro/zoom_auth_meeting_security.D--IL3kg_ZMGPzQ.webp",
+      "_astro/zoom_auth_settings_univ_account.DT5J_ixg_Z1ArxPw.webp",
+      "_astro/zoom_auth_settings_univ_account.DluG3ts8_Z2qTJDz.webp",
+      "_astro/zoom_auth_settings_univ_domain.CMJ2cSa8_2kio2W.webp",
+      "_astro/zoom_auth_settings_univ_domain.DdXVcy1v_1qmtXH.webp"
+    ],
+    "removed": [
+      "_astro/1.BUJ9-RDh_26polb.webp",
+      "_astro/1.ByWjzewU_m5pfE.webp",
+      "_astro/2.D32aovtN_Z26yDLw.webp",
+      "_astro/2.DxMlgMxB_Z1u05kE.webp",
+      "_astro/3.B21IENEB_Au3n2.webp",
+      "_astro/3.COFKVLE9_Z2f5VE.webp",
+      "_astro/4.D1EY2HZt_Z2rqgTu.webp",
+      "_astro/ZoomApps_audio.EgUhrkuP_Z1uXmTt.webp",
+      "_astro/ZoomApps_changedevice.D0EVwc8V_1dHbnT.webp",
+      "_astro/ZoomApps_copylink.BLbeRdJI_1BchRG.webp",
+      "_astro/ZoomApps_copylink_meetinginfo.BCnkDcEd_ByJOG.webp",
+      "_astro/ZoomApps_download_mac.20v1zNUm_1Wks1a.webp",
+      "_astro/ZoomApps_download_web.DJZuDyKY_1DvuwP.webp",
+      "_astro/ZoomApps_download_windows.5p_OIJdJ_1tNWjn.webp",
+      "_astro/ZoomApps_installed.BaZrgk4x_2kVfSM.webp",
+      "_astro/ZoomApps_newmeeting.YBwKQxE7_Z1mkomv.webp",
+      "_astro/ZoomApps_schedule.BQArWtOA_2qKB7R.webp",
+      "_astro/ZoomApps_schedule_check.B0zfr9b2_skXfk.webp",
+      "_astro/ZoomApps_schedule_detail.zGVZeyD-_2kyIeo.webp",
+      "_astro/ZoomApps_schedule_invitation.CkmGul4A_ZGCrPQ.webp",
+      "_astro/ZoomApps_schedule_remind.Bh7D7401_1WQi0m.webp",
+      "_astro/ZoomApps_setting.C7YtqGW9_YCBTs.webp",
+      "_astro/ZoomApps_updatable.B9bNH3rY_102lP5.webp",
+      "_astro/ZoomApps_updatecheck_1.CIfH0mhV_KwNFf.webp",
+      "_astro/ZoomApps_updatecheck_2.Dn3nr9rO_ZQfBBP.webp",
+      "_astro/delete-recent.B-D0oVzv_2fcCY9.webp",
+      "_astro/delete-recent.DN7Nl4X0_Z2nrC4F.webp",
+      "_astro/delete-recover.Aq6citA9_Z2sDLot.webp",
+      "_astro/delete-recover.BX02_f09_Z1in5KY.webp",
+      "_astro/delete.BmMGtYp-_Z28yyuf.webp",
+      "_astro/delete.D5UFC4mJ_Z3b9OF.webp",
+      "_astro/edit-app.2IJrgxqz_AcMas.webp",
+      "_astro/edit-app.jnLu8JLY_Z1MkvfI.webp",
+      "_astro/edit-bulk.BJtmpT1U_Z22EP2U.webp",
+      "_astro/edit-bulk.CUOuvMUB_Z1CR1g9.webp",
+      "_astro/edit.CGZnfLiA_Z23CEP9.webp",
+      "_astro/edit.DfXOrrJZ_Z1AgSD4.webp",
+      "_astro/how-to-enter-delete.1bYo6-Er_1IEgJ9.webp",
+      "_astro/how-to-enter-delete.ZzijbRNT_24h6DT.webp",
+      "_astro/how-to-enter-edit.DO3EGSo-_Z1IA2u1.webp",
+      "_astro/how-to-enter-edit.J3pvHDvL_2uIpR6.webp",
+      "_astro/how-to-enter-manage.B4y7jf8E_amrU0.webp",
+      "_astro/how-to-enter-manage.BQAhsv6__ZmyAS.webp",
+      "_astro/manage.BTxWgwJm_1nq19c.webp",
+      "_astro/manage.gndL3Y-m_DqscE.webp",
+      "_astro/zoom_auth_meeting_edit.DswwAtNB_Z1dDYCB.webp",
+      "_astro/zoom_auth_meeting_edit.jtOh-ni7_Z2ddmQm.webp",
+      "_astro/zoom_auth_meeting_page.BCUJdPTU_1OFt8z.webp",
+      "_astro/zoom_auth_meeting_page.CE98CHlk_Z1KrucW.webp",
+      "_astro/zoom_auth_meeting_security.CQ40aELO_Z1WHwG1.webp",
+      "_astro/zoom_auth_meeting_security.DI4e6AVL_gIAR8.webp",
+      "_astro/zoom_auth_settings_univ_account.BUM3wr2G_Z1682rT.webp",
+      "_astro/zoom_auth_settings_univ_account.DBp2rFhc_Z2uHEYm.webp",
+      "_astro/zoom_auth_settings_univ_domain.1-5fPyVC_KapkB.webp",
+      "_astro/zoom_auth_settings_univ_domain.7sixeqmQ_ZI3gR2.webp"
+    ]
+  },
+  "files": [],
+  "redirects": []
+}
