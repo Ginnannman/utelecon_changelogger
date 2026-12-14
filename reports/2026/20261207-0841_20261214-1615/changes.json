@@ -1,0 +1,143 @@
+{
+  "format": 2,
+  "kind": "weekly",
+  "since": "2026-12-07T08:41:35+09:00",
+  "until": "2026-12-14T16:15:00+09:00",
+  "repo": "utelecon/utelecon.github.io",
+  "old": {
+    "sha": "3581f60307fecce98b66472dc54b9470cbf0b8ec",
+    "committedAt": "2026-12-06T23:37:17+09:00",
+    "node": "v24.22.3"
+  },
+  "new": {
+    "sha": "0063dc4de593b7f0acf153885f07db7c7c573026",
+    "committedAt": "2026-12-13T18:02:50+09:00",
+    "node": "v24.22.3"
+  },
+  "toolSha": "626df5c663318b6da24ff3abb176c4fe166c4890",
+  "sharedContentMinPages": 5,
+  "generatedAt": "2026-12-14T07:21:01.645Z",
+  "warnings": [],
+  "counts": {
+    "pages": 2,
+    "sharedContent": 0,
+    "chrome": 0,
+    "assets": 68,
+    "files": 0,
+    "redirects": 0
+  },
+  "pages": [
+    {
+      "key": "/zoom/usage/chat/",
+      "title": "Zoomミーティングでチャットを使う",
+      "file": "pages/zoom__usage__chat.md",
+      "ja": {
+        "path": "/zoom/usage/chat/",
+        "state": "unchanged",
+        "oldSource": "src/pages/zoom/usage/chat/index.mdx",
+        "newSource": "src/pages/zoom/usage/chat/index.mdx"
+      },
+      "en": {
+        "path": "/en/zoom/usage/chat/",
+        "state": "modified",
+        "oldSource": "src/pages/en/zoom/usage/chat/index.mdx",
+        "newSource": "src/pages/en/zoom/usage/chat/index.mdx"
+      }
+    },
+    {
+      "key": "/zoom/usage/reaction/",
+      "title": "Zoom リアクション（挙手・絵文字等）機能",
+      "file": "pages/zoom__usage__reaction.md",
+      "ja": {
+        "path": "/zoom/usage/reaction/",
+        "state": "modified",
+        "oldSource": "src/pages/zoom/usage/reaction/index.md",
+        "newSource": "src/pages/zoom/usage/reaction/index.md"
+      },
+      "en": {
+        "path": "/en/zoom/usage/reaction/",
+        "state": "unchanged",
+        "oldSource": "src/pages/en/zoom/usage/reaction/index.md",
+        "newSource": "src/pages/en/zoom/usage/reaction/index.md"
+      }
+    }
+  ],
+  "sharedContent": [],
+  "chrome": [],
+  "assets": {
+    "added": [
+      "_astro/Webportal_meeting.Ded8iz7R_KwQy.webp",
+      "_astro/Zoomwebportal.DsO9KqDk_26Om1r.webp",
+      "_astro/allow_direct_message.DufyJ6gY_Z10nm5H.webp",
+      "_astro/chat_on.Yz40gnCF_Z2ix8m7.webp",
+      "_astro/chatpanel.VnVleg1H_HVTC7.webp",
+      "_astro/cloud_setting.P1SNFvkz_foaKR.webp",
+      "_astro/edit.C6CT414y_2kb7Un.webp",
+      "_astro/emoji_sent.B_1L7LRO_1gT7E1.webp",
+      "_astro/format.D0-8WABb_Z17510P.webp",
+      "_astro/format_kind.Bj139sIc_Z2fExqT.webp",
+      "_astro/howtodelete.B803pih5_Z12MmkV.webp",
+      "_astro/howtoreply.BxPlnfAp_Z1zdEtN.webp",
+      "_astro/howtouse.BpqJT9P6_Z10bdC6.webp",
+      "_astro/meeting_basic.BpccAxKB_jP5mi.webp",
+      "_astro/pulldown.SqoGJq4Q_1AxrVu.webp",
+      "_astro/reply_display.CDf_KgxS_3CBQf.webp",
+      "_astro/savechat.Df6q8_Po_ZPFcjS.webp",
+      "_astro/screenshot_icon.BAIy1XTs_Z1RVJu0.webp",
+      "_astro/send.u2BybOZi_Z1dWfaW.webp",
+      "_astro/where_to_save.C8QI5s2a_2p7rF2.webp",
+      "_astro/zoom_details_button_mobile.B-ROroJr_1nOGfD.webp",
+      "_astro/zoom_each_reaction_button_mobile.TcMn0Vvi_Z1Q10RS.webp",
+      "_astro/zoom_each_reaction_button_mobile_details.7lszN59A_1syKFq.webp",
+      "_astro/zoom_each_reaction_button_pc.BbfmS8vU_Z1GDde7.webp",
+      "_astro/zoom_each_reaction_button_pc_number.st4KbaUV_BFjug.webp",
+      "_astro/zoom_host_delete_feedback.DsqVV0G__Z4G9k.webp",
+      "_astro/zoom_host_lower_hands.DBoFYJ6t_2wCIN7.webp",
+      "_astro/zoom_reaction_activate_from_browser.CrAd6ccy_ZmhoeI.webp",
+      "_astro/zoom_reaction_activate_gesture_from_lower_belt.BGJO-G_w_ZMFECs.webp",
+      "_astro/zoom_reaction_activate_gesture_from_setting.CHCnVe5C_ZNfEw7.webp",
+      "_astro/zoom_reaction_button.BrHlI56N_ZXuahD.webp",
+      "_astro/zoom_reaction_host_setting.CM3-NHdH_7Jr1q.webp",
+      "_astro/zoom_reaction_list.BWUSTbpU_ZU94oc.webp",
+      "_astro/zoom_reaction_meeting_basic_settings.DSBvUZgf_Z1PpBdN.webp",
+      "_astro/zoom_reaction_number.D59VBiWQ_1i76HI.webp",
+      "_astro/zoom_reaction_putting_down_hand.C6FhHtZf_1qVeCY.webp",
+      "_astro/zoom_reaction_video.DXyYDMNt_Z1hUMD0.webp"
+    ],
+    "removed": [
+      "_astro/Webportal_meeting.DzFpQgop_16m6Sx.webp",
+      "_astro/Zoomwebportal.B4LgWIe4_ZWwr8r.webp",
+      "_astro/chat_on.FPcsBv3z_ZFIPA6.webp",
+      "_astro/chatpanel.DCtB1UKm_Z2qCWFt.webp",
+      "_astro/cloud_setting.BGfp5FzI_3h0iS.webp",
+      "_astro/edit.WBX1l9VE_ZOwnHR.webp",
+      "_astro/emoji_sent.DjpPUNGC_2g7Ccs.webp",
+      "_astro/format.DYvqTZ2o_Z1Futu4.webp",
+      "_astro/format_kind.DSr4iywu_ZaDsuB.webp",
+      "_astro/howtodelete.D60Scbrl_ZBSDY3.webp",
+      "_astro/howtoreply.Ccmf0a7n_18VoV0.webp",
+      "_astro/howtouse.Rrq9yfwP_22k8NY.webp",
+      "_astro/meeting_basic.rMBr_rlk_Z1Uj9SL.webp",
+      "_astro/pulldown.ci8KL330_ZSeYAF.webp",
+      "_astro/reply_display.CxIBmtxS_1oCdq2.webp",
+      "_astro/savechat.DBDxOFXF_Z1YvLX7.webp",
+      "_astro/screenshot_icon.DHkbelJM_1Elr2V.webp",
+      "_astro/send.A80nAQGw_2rapg6.webp",
+      "_astro/where_to_save.eTIzgyaq_IhHdX.webp",
+      "_astro/zoom_details_button_mobile.DLZr_7Gw_1b3I2.webp",
+      "_astro/zoom_each_reaction_button_mobile.BgNieoHF_23um4D.webp",
+      "_astro/zoom_each_reaction_button_pc.COqHoWrg_Z1T8Haq.webp",
+      "_astro/zoom_reaction_activate_from_browser.CSYTYFey_Z2iiFly.webp",
+      "_astro/zoom_reaction_activate_gesture_from_lower_belt.E4R9-wNC_tkKNS.webp",
+      "_astro/zoom_reaction_activate_gesture_from_setting.Bi_6DeFD_1n7uck.webp",
+      "_astro/zoom_reaction_button.C00ALNKf_Z15WRA3.webp",
+      "_astro/zoom_reaction_host_setting.CJwK-JOe_1ubVJU.webp",
+      "_astro/zoom_reaction_list.BZAhxqUf_1DFlIm.webp",
+      "_astro/zoom_reaction_meeting_basic_settings.DX3_wBp0_17LWSP.webp",
+      "_astro/zoom_reaction_putting_down_hand.sLm1NfPI_17raK2.webp",
+      "_astro/zoom_reaction_video.7-zZrdXv_1Y2JIU.webp"
+    ]
+  },
+  "files": [],
+  "redirects": []
+}
