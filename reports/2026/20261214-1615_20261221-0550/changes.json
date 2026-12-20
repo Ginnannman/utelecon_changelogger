@@ -1,0 +1,378 @@
+{
+  "format": 2,
+  "kind": "weekly",
+  "since": "2026-12-14T16:15:00+09:00",
+  "until": "2026-12-21T05:50:28+09:00",
+  "repo": "utelecon/utelecon.github.io",
+  "old": {
+    "sha": "0063dc4de593b7f0acf153885f07db7c7c573026",
+    "committedAt": "2026-12-13T18:02:50+09:00",
+    "node": "v24.24.0"
+  },
+  "new": {
+    "sha": "e14a356abfc78abcb657afdf0d220d1bfae6127c",
+    "committedAt": "2026-12-18T17:53:45+09:00",
+    "node": "v24.24.0"
+  },
+  "toolSha": "278f05d123f55fafc59baee7d13e414c5bd7bf90",
+  "sharedContentMinPages": 5,
+  "generatedAt": "2026-12-20T20:55:29.323Z",
+  "warnings": [],
+  "counts": {
+    "pages": 13,
+    "sharedContent": 2,
+    "chrome": 0,
+    "assets": 90,
+    "files": 0,
+    "redirects": 0
+  },
+  "pages": [
+    {
+      "key": "/",
+      "title": "情報システムの総合案内サイト @ 東京大学",
+      "file": "pages/index.md",
+      "ja": {
+        "path": "/",
+        "state": "modified",
+        "oldSource": "src/pages/index.mdx",
+        "newSource": "src/pages/index.mdx"
+      },
+      "en": {
+        "path": "/en/",
+        "state": "modified",
+        "oldSource": "src/pages/en/index.mdx",
+        "newSource": "src/pages/en/index.mdx"
+      }
+    },
+    {
+      "key": "/docs/byod/",
+      "title": "東京大学のBYOD方針",
+      "file": "pages/docs__byod.md",
+      "ja": {
+        "path": "/docs/byod/",
+        "state": "modified",
+        "oldSource": "src/pages/docs/byod.md",
+        "newSource": "src/pages/docs/byod.md"
+      },
+      "en": {
+        "path": "/en/docs/byod/",
+        "state": "modified",
+        "oldSource": "src/pages/en/docs/byod.md",
+        "newSource": "src/pages/en/docs/byod.md"
+      }
+    },
+    {
+      "key": "/notice/",
+      "title": "お知らせ",
+      "file": "pages/notice.md",
+      "ja": {
+        "path": "/notice/",
+        "state": "modified",
+        "oldSource": "src/pages/notice/index.mdx",
+        "newSource": "src/pages/notice/index.mdx"
+      },
+      "en": {
+        "path": "/en/notice/",
+        "state": "modified",
+        "oldSource": "src/pages/en/notice/index.mdx",
+        "newSource": "src/pages/en/notice/index.mdx"
+      }
+    },
+    {
+      "key": "/sitemap/",
+      "title": "サイトマップ",
+      "file": "pages/sitemap.md",
+      "ja": {
+        "path": "/sitemap/",
+        "state": "unchanged",
+        "oldSource": "src/pages/sitemap/index.mdx",
+        "newSource": "src/pages/sitemap/index.mdx"
+      },
+      "en": {
+        "path": "/en/sitemap/",
+        "state": "modified",
+        "oldSource": "src/pages/en/sitemap/index.mdx",
+        "newSource": "src/pages/en/sitemap/index.mdx"
+      }
+    },
+    {
+      "key": "/support/",
+      "title": "サポート窓口",
+      "file": "pages/support.md",
+      "ja": {
+        "path": "/support/",
+        "state": "modified",
+        "oldSource": "src/pages/support/index.mdx",
+        "newSource": "src/pages/support/index.mdx"
+      },
+      "en": {
+        "path": "/en/support/",
+        "state": "modified",
+        "oldSource": "src/pages/en/support/index.mdx",
+        "newSource": "src/pages/en/support/index.mdx"
+      }
+    },
+    {
+      "key": "/utokyo_account/",
+      "title": "UTokyo Account",
+      "file": "pages/utokyo_account.md",
+      "ja": {
+        "path": "/utokyo_account/",
+        "state": "modified",
+        "oldSource": "src/pages/utokyo_account/index.mdx",
+        "newSource": "src/pages/utokyo_account/index.mdx"
+      },
+      "en": {
+        "path": "/en/utokyo_account/",
+        "state": "modified",
+        "oldSource": "src/pages/en/utokyo_account/index.mdx",
+        "newSource": "src/pages/en/utokyo_account/index.mdx"
+      }
+    },
+    {
+      "key": "/utokyo_account/mfa/initial/",
+      "title": "UTokyo Account多要素認証の初期設定手順",
+      "file": "pages/utokyo_account__mfa__initial.md",
+      "ja": {
+        "path": "/utokyo_account/mfa/initial/",
+        "state": "modified",
+        "oldSource": "src/pages/utokyo_account/mfa/initial/index.mdx",
+        "newSource": "src/pages/utokyo_account/mfa/initial/index.mdx"
+      },
+      "en": {
+        "path": "/en/utokyo_account/mfa/initial/",
+        "state": "unchanged",
+        "oldSource": "src/pages/en/utokyo_account/mfa/initial/index.mdx",
+        "newSource": "src/pages/en/utokyo_account/mfa/initial/index.mdx"
+      }
+    },
+    {
+      "key": "/utokyo_account/mfa/yubikey-totp/",
+      "title": "UTokyo Account多要素認証におけるYubico Authenticatorアプリの利用方法",
+      "file": "pages/utokyo_account__mfa__yubikey-totp.md",
+      "ja": {
+        "path": "/utokyo_account/mfa/yubikey-totp/",
+        "state": "modified",
+        "oldSource": "src/pages/utokyo_account/mfa/yubikey-totp/index.mdx",
+        "newSource": "src/pages/utokyo_account/mfa/yubikey-totp/index.mdx"
+      },
+      "en": {
+        "path": "/en/utokyo_account/mfa/yubikey-totp/",
+        "state": "unchanged",
+        "oldSource": "src/pages/en/utokyo_account/mfa/yubikey-totp/index.md",
+        "newSource": "src/pages/en/utokyo_account/mfa/yubikey-totp/index.md"
+      }
+    },
+    {
+      "key": "/utokyo_wifi/",
+      "title": "UTokyo Wi-Fi",
+      "file": "pages/utokyo_wifi.md",
+      "ja": {
+        "path": "/utokyo_wifi/",
+        "state": "modified",
+        "oldSource": "src/pages/utokyo_wifi/index.mdx",
+        "newSource": "src/pages/utokyo_wifi/index.mdx"
+      },
+      "en": {
+        "path": "/en/utokyo_wifi/",
+        "state": "modified",
+        "oldSource": "src/pages/en/utokyo_wifi/index.mdx",
+        "newSource": "src/pages/en/utokyo_wifi/index.mdx"
+      }
+    },
+    {
+      "key": "/utokyo_wifi/trouble_shooting/",
+      "title": "UTokyo Wi-Fiのトラブルシューティング",
+      "file": "pages/utokyo_wifi__trouble_shooting.md",
+      "ja": {
+        "path": "/utokyo_wifi/trouble_shooting/",
+        "state": "shared",
+        "oldSource": "src/pages/utokyo_wifi/trouble_shooting.mdx",
+        "newSource": "src/pages/utokyo_wifi/trouble_shooting.mdx"
+      },
+      "en": {
+        "path": "/en/utokyo_wifi/trouble_shooting/",
+        "state": "modified",
+        "oldSource": "src/pages/en/utokyo_wifi/trouble_shooting.mdx",
+        "newSource": "src/pages/en/utokyo_wifi/trouble_shooting.mdx"
+      }
+    },
+    {
+      "key": "/zoom/misc/report/",
+      "title": "Zoomのレポート機能を使って出席を管理する",
+      "file": "pages/zoom__misc__report.md",
+      "ja": {
+        "path": "/zoom/misc/report/",
+        "state": "unchanged",
+        "oldSource": "src/pages/zoom/misc/report/index.md",
+        "newSource": "src/pages/zoom/misc/report/index.md"
+      },
+      "en": {
+        "path": "/en/zoom/misc/report/",
+        "state": "modified",
+        "oldSource": "src/pages/en/zoom/misc/report/index.md",
+        "newSource": "src/pages/en/zoom/misc/report/index.md"
+      }
+    },
+    {
+      "key": "/zoom/usage/poll/",
+      "title": "Zoom 投票機能",
+      "file": "pages/zoom__usage__poll.md",
+      "ja": {
+        "path": "/zoom/usage/poll/",
+        "state": "modified",
+        "oldSource": "src/pages/zoom/usage/poll/index.mdx",
+        "newSource": "src/pages/zoom/usage/poll/index.mdx"
+      },
+      "en": {
+        "path": "/en/zoom/usage/poll/",
+        "state": "unchanged",
+        "oldSource": "src/pages/en/zoom/usage/poll/index.mdx",
+        "newSource": "src/pages/en/zoom/usage/poll/index.mdx"
+      }
+    },
+    {
+      "key": "/zoom/usage/reaction/",
+      "title": "Zoom リアクション（挙手・絵文字等）機能",
+      "file": "pages/zoom__usage__reaction.md",
+      "ja": {
+        "path": "/zoom/usage/reaction/",
+        "state": "modified",
+        "oldSource": "src/pages/zoom/usage/reaction/index.md",
+        "newSource": "src/pages/zoom/usage/reaction/index.md"
+      },
+      "en": {
+        "path": "/en/zoom/usage/reaction/",
+        "state": "modified",
+        "oldSource": "src/pages/en/zoom/usage/reaction/index.md",
+        "newSource": "src/pages/en/zoom/usage/reaction/index.md"
+      }
+    }
+  ],
+  "sharedContent": [
+    {
+      "file": "common/content-1.md",
+      "paths": [
+        "/en/utokyo_wifi/android/",
+        "/en/utokyo_wifi/certificate_renewal/",
+        "/en/utokyo_wifi/ios/",
+        "/en/utokyo_wifi/lodge/",
+        "/en/utokyo_wifi/macos/",
+        "/en/utokyo_wifi/windows/"
+      ]
+    },
+    {
+      "file": "common/content-2.md",
+      "paths": [
+        "/utokyo_wifi/android-cat/",
+        "/utokyo_wifi/android/",
+        "/utokyo_wifi/certificate_renewal/",
+        "/utokyo_wifi/ios/",
+        "/utokyo_wifi/lodge/",
+        "/utokyo_wifi/macos/",
+        "/utokyo_wifi/trouble_shooting/",
+        "/utokyo_wifi/windows/",
+        "/utokyo_wifi/wired_lan/"
+      ]
+    }
+  ],
+  "chrome": [],
+  "assets": {
+    "added": [
+      "_astro/ReportExport.Cyb6Yi1n_Zn2BUC.webp",
+      "_astro/ReportFirststep.Dm4rIw7U_laDtD.webp",
+      "_astro/ReportReport.Br10nlp9_Z1Hr3GL.webp",
+      "_astro/ReportSelectmeeting.CLeK6bu7_Z1OhM36.webp",
+      "_astro/ReportShowlist.r0-yaqSx_Z2wlPYR.webp",
+      "_astro/activate2.DEdFOsWn_1FdQuP.webp",
+      "_astro/activate3.ZnkVKuKG_Z1EgaBk.webp",
+      "_astro/activate4.Pg1cvmuj_e6Dsy.webp",
+      "_astro/answerpoll.fEbPA9QE_Z1HX46O.webp",
+      "_astro/answershare.DMMXUvbz_Z2qkEtY.webp",
+      "_astro/createbefore2.BYp8hlhz_1oL6nE.webp",
+      "_astro/createbefore3.OgXZMFS4_Z1WT8LU.webp",
+      "_astro/createbefore4.CBS9gUzN_sS74A.webp",
+      "_astro/createbefore5.D48VUnQf_Z2uiU6J.webp",
+      "_astro/createreport.DC6iUjI__1cHfd.webp",
+      "_astro/createwhile2-1.DQeipM96_Z1QvJ3p.webp",
+      "_astro/createwhile2-2.CFBK5omM_Z81bsp.webp",
+      "_astro/createwhile3.DIPLPoqS_1VflPm.webp",
+      "_astro/detail.BHLtGbLX_Zab3Uz.webp",
+      "_astro/downloadreport.PFVH4uhL_Z25FCQM.webp",
+      "_astro/lookresult.A5s-yxAf_1KwX3m.webp",
+      "_astro/lowerpart.CpX2JJUO_ZciROp.webp",
+      "_astro/pollended.Bh7utbss_Z1q7qAC.webp",
+      "_astro/quizsharingresults.DuEcV82I_ZIQQbt.webp",
+      "_astro/reporttab.DPTfG2YX_1fzpp1.webp",
+      "_astro/result.BLFRf1cH_ZzF5KD.webp",
+      "_astro/resultinbrowser.20fIxXye_T2Hdd.webp",
+      "_astro/screenwhilepolling.DHyKlWbC_1QtWk7.webp",
+      "_astro/searchmeeting.CR--29ie_ZyEGoW.webp",
+      "_astro/selectpoll.B65PMaUi_Z1GdxJn.webp",
+      "_astro/sharing.ODK8nlO2_Z1YdOcC.webp",
+      "_astro/startpoll.Dfo7zorr_Z1X824p.webp",
+      "_astro/stopsharing.CKBPZCEh_ZOjLvE.webp",
+      "_astro/usagereport.C_ljqJD7_27QBWC.webp",
+      "_astro/zoom_details_button_mobile.DVvFkItp_Z1ifnSq.webp",
+      "_astro/zoom_each_reaction_button_mobile.B275kn-f_foutQ.webp",
+      "_astro/zoom_each_reaction_button_mobile_details.nf6fIFiS_2uGRLu.webp",
+      "_astro/zoom_each_reaction_button_pc.ChBanamC_24Qjip.webp",
+      "_astro/zoom_each_reaction_button_pc_number.Chev6EW7_27H1Sh.webp",
+      "_astro/zoom_host_delete_feedback.BdIsxBRz_ZRK2K.webp",
+      "_astro/zoom_host_lower_hands.CSN495wq_1viL70.webp",
+      "_astro/zoom_reaction_activate_from_browser.C36wYDjF_Z1S8zUw.webp",
+      "_astro/zoom_reaction_activate_gesture_from_lower_belt.BB3xBedF_Z1xNLT4.webp",
+      "_astro/zoom_reaction_activate_gesture_from_setting.BJzzd2Dh_Zcanop.webp",
+      "_astro/zoom_reaction_button.BId_7ge__2gcv11.webp",
+      "_astro/zoom_reaction_host_setting.DJlzHvJn_ZxiNjn.webp",
+      "_astro/zoom_reaction_list.qHAnq1BG_1uUyfg.webp",
+      "_astro/zoom_reaction_meeting_basic_settings.CgIFpQPd_Z2lO6Es.webp",
+      "_astro/zoom_reaction_number.BkYejvOk_Z1WSq1P.webp",
+      "_astro/zoom_reaction_putting_down_hand.BSo1JnSv_jiBar.webp",
+      "_astro/zoom_reaction_video.bgjt7N_L_Z2i9JCR.webp"
+    ],
+    "removed": [
+      "_astro/10_fig_zoom_usage_reaction.B19ffYVf_Z1KqiB6.webp",
+      "_astro/11_fig_zoom_usage_reaction.Ct8VgjYL_Z3uw2w.webp",
+      "_astro/12_fig_zoom_usage_reaction.DjKqCUeW_Zs3xL2.webp",
+      "_astro/1_fig_zoom_usage_reaction.BFeI5ifr_Z1MbazO.webp",
+      "_astro/2_fig_zoom_usage_reaction.nvIaMALO_ZsS0HC.webp",
+      "_astro/3_fig_zoom_usage_reaction.Dn3HmulP_ZqViv2.webp",
+      "_astro/4_fig_zoom_usage_reaction.Be4dGrFd_1F9osL.webp",
+      "_astro/5_fig_zoom_usage_reaction.C8yZLSAf_b8tzs.webp",
+      "_astro/6_fig_zoom_usage_reaction.Dg75ZIAW_1yWk9k.webp",
+      "_astro/7_fig_zoom_usage_reaction.DbheRbeF_2dttU8.webp",
+      "_astro/8_fig_zoom_usage_reaction.Csqrw535_w3Vor.webp",
+      "_astro/9_fig_zoom_usage_reaction.DD1zKfRI_Z1xgOTl.webp",
+      "_astro/activate2.CPuEmWBL_16TrNV.webp",
+      "_astro/activate3.DkZ9OJwW_1QymgR.webp",
+      "_astro/activate4.Dxcu2jRw_Z21pDyo.webp",
+      "_astro/answerpoll.Bu3NnmEw_Z24qsTA.webp",
+      "_astro/answershare.XzmuH4nQ_2a2j4i.webp",
+      "_astro/createbefore2.CULpXJuf_22r0Np.webp",
+      "_astro/createbefore3.DIATrIAh_12DkOl.webp",
+      "_astro/createbefore4.DkDoqldT_Z2tqCJX.webp",
+      "_astro/createreport.LJZzEKR7_25MlRh.webp",
+      "_astro/createwhile2.DeFjgd1m_1LfFuy.webp",
+      "_astro/createwhile3.D5BikuxW_1OOx0y.webp",
+      "_astro/detail.BlPIea5B_1yWNyI.webp",
+      "_astro/downloadreport.B6oBsCkj_ZzBelw.webp",
+      "_astro/lookresult.By0JbT8m_DLs1q.webp",
+      "_astro/lowerpart.DuMM7tMY_Z27qY1J.webp",
+      "_astro/pollended.DqYeBiOw_Z1j7kq1.webp",
+      "_astro/quizsharingresults.C3xCF4c6_1oOgCt.webp",
+      "_astro/reporttab.D5WtfiSa_ZgRr70.webp",
+      "_astro/result.C7MNxL56_Z2m6aS4.webp",
+      "_astro/resultinbrowser.Dhn3hzRd_Z26oSAA.webp",
+      "_astro/screenwhilepolling.AkPWHFiw_1NzD80.webp",
+      "_astro/searchmeeting.DVViGZcO_Z6Vxos.webp",
+      "_astro/selectenquete.CKo0kvu-_xXzu9.webp",
+      "_astro/selectpoll.DWkacGQZ_1igqrK.webp",
+      "_astro/sharing.CYTOfp55_Z2sxTtl.webp",
+      "_astro/startpoll.C5V1NXSN_1J0uui.webp",
+      "_astro/stopsharing.BJYkqe5m_14YCrr.webp"
+    ]
+  },
+  "files": [],
+  "redirects": []
+}
