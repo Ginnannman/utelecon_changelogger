@@ -1,0 +1,315 @@
+{
+  "format": 2,
+  "kind": "weekly",
+  "since": "2026-12-21T05:50:28+09:00",
+  "until": "2026-12-28T06:38:19+09:00",
+  "repo": "utelecon/utelecon.github.io",
+  "old": {
+    "sha": "e14a356abfc78abcb657afdf0d220d1bfae6127c",
+    "committedAt": "2026-12-18T17:53:45+09:00",
+    "node": "v24.24.0"
+  },
+  "new": {
+    "sha": "b2d0e03f207fbdcfffafd9993fd8a70c73776053",
+    "committedAt": "2026-12-24T20:22:47+09:00",
+    "node": "v24.24.0"
+  },
+  "toolSha": "aed09c103cb26d3b809aea5a8b2b5aa27fde663b",
+  "sharedContentMinPages": 5,
+  "generatedAt": "2026-12-27T21:44:08.405Z",
+  "warnings": [],
+  "counts": {
+    "pages": 11,
+    "sharedContent": 4,
+    "chrome": 0,
+    "assets": 35,
+    "files": 0,
+    "redirects": 0
+  },
+  "pages": [
+    {
+      "key": "/",
+      "title": "情報システムの総合案内サイト @ 東京大学",
+      "file": "pages/index.md",
+      "ja": {
+        "path": "/",
+        "state": "modified",
+        "oldSource": "src/pages/index.mdx",
+        "newSource": "src/pages/index.mdx"
+      },
+      "en": {
+        "path": "/en/",
+        "state": "modified",
+        "oldSource": "src/pages/en/index.mdx",
+        "newSource": "src/pages/en/index.mdx"
+      }
+    },
+    {
+      "key": "/eccs/chromeos/apps/",
+      "title": "ChromeOSで利用可能なアプリケーション",
+      "file": "pages/eccs__chromeos__apps.md",
+      "ja": {
+        "path": "/eccs/chromeos/apps/",
+        "state": "modified",
+        "oldSource": "src/pages/eccs/chromeos/apps/index.mdx",
+        "newSource": "src/pages/eccs/chromeos/apps/index.mdx"
+      },
+      "en": {
+        "path": "/en/eccs/chromeos/apps/",
+        "state": "modified",
+        "oldSource": "src/pages/en/eccs/chromeos/apps/index.mdx",
+        "newSource": "src/pages/en/eccs/chromeos/apps/index.mdx"
+      }
+    },
+    {
+      "key": "/google/",
+      "title": "ECCSクラウドメール (Google Workspace)",
+      "file": "pages/google.md",
+      "ja": {
+        "path": "/google/",
+        "state": "unchanged",
+        "oldSource": "src/pages/google/index.mdx",
+        "newSource": "src/pages/google/index.mdx"
+      },
+      "en": {
+        "path": "/en/google/",
+        "state": "modified",
+        "oldSource": "src/pages/en/google/index.mdx",
+        "newSource": "src/pages/en/google/index.mdx"
+      }
+    },
+    {
+      "key": "/google/youtube/",
+      "title": "YouTube",
+      "file": "pages/google__youtube.md",
+      "ja": {
+        "path": "/google/youtube/",
+        "state": "unchanged",
+        "oldSource": "src/pages/google/youtube/index.mdx",
+        "newSource": "src/pages/google/youtube/index.mdx"
+      },
+      "en": {
+        "path": "/en/google/youtube/",
+        "state": "added",
+        "oldSource": null,
+        "newSource": "src/pages/en/google/youtube/index.mdx"
+      }
+    },
+    {
+      "key": "/newsletter/archives/",
+      "title": "uteleconメールマガジン バックナンバー",
+      "file": "pages/newsletter__archives.md",
+      "ja": {
+        "path": "/newsletter/archives/",
+        "state": "modified",
+        "oldSource": "src/pages/newsletter/archives/index.mdx",
+        "newSource": "src/pages/newsletter/archives/index.mdx"
+      },
+      "en": {
+        "path": "/en/newsletter/archives/",
+        "state": "absent",
+        "oldSource": null,
+        "newSource": null
+      }
+    },
+    {
+      "key": "/newsletter/archives/20261224/",
+      "title": "vol.9",
+      "file": "pages/newsletter__archives__20261224.md",
+      "ja": {
+        "path": "/newsletter/archives/20261224/",
+        "state": "added",
+        "oldSource": null,
+        "newSource": "src/pages/newsletter/archives/20261224/index.md"
+      },
+      "en": {
+        "path": "/en/newsletter/archives/20261224/",
+        "state": "absent",
+        "oldSource": null,
+        "newSource": null
+      }
+    },
+    {
+      "key": "/notice/",
+      "title": "お知らせ",
+      "file": "pages/notice.md",
+      "ja": {
+        "path": "/notice/",
+        "state": "modified",
+        "oldSource": "src/pages/notice/index.mdx",
+        "newSource": "src/pages/notice/index.mdx"
+      },
+      "en": {
+        "path": "/en/notice/",
+        "state": "modified",
+        "oldSource": "src/pages/en/notice/index.mdx",
+        "newSource": "src/pages/en/notice/index.mdx"
+      }
+    },
+    {
+      "key": "/notice/2026/1117-kiro-for-students/",
+      "title": "学生向け「Kiro for Students」プログラムによるKiroの無償提供について",
+      "file": "pages/notice__2026__1117-kiro-for-students.md",
+      "ja": {
+        "path": "/notice/2026/1117-kiro-for-students/",
+        "state": "added",
+        "oldSource": null,
+        "newSource": "src/pages/notice/2026/1117-kiro-for-students.md"
+      },
+      "en": {
+        "path": "/en/notice/2026/1117-kiro-for-students/",
+        "state": "added",
+        "oldSource": null,
+        "newSource": "src/pages/en/notice/2026/1117-kiro-for-students.md"
+      }
+    },
+    {
+      "key": "/sitemap/",
+      "title": "サイトマップ",
+      "file": "pages/sitemap.md",
+      "ja": {
+        "path": "/sitemap/",
+        "state": "modified",
+        "oldSource": "src/pages/sitemap/index.mdx",
+        "newSource": "src/pages/sitemap/index.mdx"
+      },
+      "en": {
+        "path": "/en/sitemap/",
+        "state": "modified",
+        "oldSource": "src/pages/en/sitemap/index.mdx",
+        "newSource": "src/pages/en/sitemap/index.mdx"
+      }
+    },
+    {
+      "key": "/support/",
+      "title": "サポート窓口",
+      "file": "pages/support.md",
+      "ja": {
+        "path": "/support/",
+        "state": "modified",
+        "oldSource": "src/pages/support/index.mdx",
+        "newSource": "src/pages/support/index.mdx"
+      },
+      "en": {
+        "path": "/en/support/",
+        "state": "modified",
+        "oldSource": "src/pages/en/support/index.mdx",
+        "newSource": "src/pages/en/support/index.mdx"
+      }
+    },
+    {
+      "key": "/zoom/usage/mic_cam/virtual_background/",
+      "title": "（Zoom 学生・教員共通編）カメラに映る背景を隠すためにバーチャル背景（仮想背景）を設定する",
+      "file": "pages/zoom__usage__mic_cam__virtual_background.md",
+      "ja": {
+        "path": "/zoom/usage/mic_cam/virtual_background/",
+        "state": "modified",
+        "oldSource": "src/pages/zoom/usage/mic_cam/virtual_background/index.md",
+        "newSource": "src/pages/zoom/usage/mic_cam/virtual_background/index.md"
+      },
+      "en": {
+        "path": "/en/zoom/usage/mic_cam/virtual_background/",
+        "state": "unchanged",
+        "oldSource": "src/pages/en/zoom/usage/mic_cam/virtual_background/index.md",
+        "newSource": "src/pages/en/zoom/usage/mic_cam/virtual_background/index.md"
+      }
+    }
+  ],
+  "sharedContent": [
+    {
+      "file": "common/content-1.md",
+      "paths": [
+        "/en/slack/",
+        "/en/slack/details/",
+        "/en/slack/invited/",
+        "/en/slack/join/",
+        "/en/slack/workspace/",
+        "/en/slack/workspace/connect/"
+      ]
+    },
+    {
+      "file": "common/content-2.md",
+      "paths": [
+        "/en/utokyo_wifi/",
+        "/en/utokyo_wifi/android/",
+        "/en/utokyo_wifi/certificate_renewal/",
+        "/en/utokyo_wifi/ios/",
+        "/en/utokyo_wifi/lodge/",
+        "/en/utokyo_wifi/macos/",
+        "/en/utokyo_wifi/trouble_shooting/",
+        "/en/utokyo_wifi/windows/"
+      ]
+    },
+    {
+      "file": "common/content-3.md",
+      "paths": [
+        "/slack/",
+        "/slack/details/",
+        "/slack/invited/",
+        "/slack/join/",
+        "/slack/workspace/",
+        "/slack/workspace/connect/",
+        "/slack/workspace/migration/"
+      ]
+    },
+    {
+      "file": "common/content-4.md",
+      "paths": [
+        "/utokyo_wifi/",
+        "/utokyo_wifi/android-cat/",
+        "/utokyo_wifi/android/",
+        "/utokyo_wifi/certificate_renewal/",
+        "/utokyo_wifi/ios/",
+        "/utokyo_wifi/lodge/",
+        "/utokyo_wifi/macos/",
+        "/utokyo_wifi/trouble_shooting/",
+        "/utokyo_wifi/windows/",
+        "/utokyo_wifi/wired_lan/"
+      ]
+    }
+  ],
+  "chrome": [],
+  "assets": {
+    "added": [
+      "_astro/add_avatar_onmeeting.wY3PVHrG_Z10XbJd.webp",
+      "_astro/add_original_avatar.CR9opTJJ_KMXb1.webp",
+      "_astro/add_virtual_screen.0oVXBSbU_ZOweug.webp",
+      "_astro/add_virtual_screen_onmeeting.Dv_pJGAa_240yFj.webp",
+      "_astro/avatar_onmeeting.C-xLtB0h_ZuS3nr.webp",
+      "_astro/create-channel-name.D-64b11z_Z1854r7.webp",
+      "_astro/create-channel-start.BUiWVfCR_Z2vtY95.webp",
+      "_astro/create-channel.CPZNwgdY_1MSXFy.webp",
+      "_astro/open_settings.CvNMHZml_8V6GF.webp",
+      "_astro/open_settings_of_avatar.DlUwg54G_1av7eV.webp",
+      "_astro/open_settings_of_video.Dpbyu1YU_1mQ8kb.webp",
+      "_astro/open_settings_of_video_filter.Cw8_0wPl_1KTrgv.webp",
+      "_astro/open_settings_of_virtual_screen.DLlaBtvV_28AoJs.webp",
+      "_astro/select_avatar.ClnCLKKs_ptBwx.webp",
+      "_astro/select_settings_of_avatar.DDfsdp6n_ZNNKdH.webp",
+      "_astro/select_settings_of_video_filter.COHO9PBu_ZlzyJ2.webp",
+      "_astro/select_settings_of_virtual_screen.DsYYD31e_ZQN256.webp",
+      "_astro/video_filter_onmeeting.CvSvI4H8_1CLdx9.webp",
+      "_astro/virtual_screen_onmeeting.BJXVGJuo_Z1BKM7U.webp",
+      "_astro/watch-account-icon.DZKBx7Q0_Z2pb3i0.webp",
+      "_astro/watch-cannot-play.C48sXJtj_Z15jOT5.webp",
+      "_astro/watch-private.MPBAbXt9_JYHGb.webp",
+      "_astro/watch-select-account.C1zwmz8q_OS9Kz.webp",
+      "_astro/watch-switch-account.Cap-MjtP_1JQVVr.webp"
+    ],
+    "removed": [
+      "_astro/add_original_avatar.wt5JxJ0e_hADrC.webp",
+      "_astro/add_virtual_screen.BU_4KLPn_Z2aSUwM.webp",
+      "_astro/open_settings.CoCQZ1_y_Zn097P.webp",
+      "_astro/open_settings_of_avatar.CBY_bYwx_Z1J7gAH.webp",
+      "_astro/open_settings_of_video.DSNbQFrZ_Z9WR7.webp",
+      "_astro/open_settings_of_video_filter.CnGvG7sQ_13mHoj.webp",
+      "_astro/open_settings_of_virtual_screen.DZUWak9n_mByY0.webp",
+      "_astro/select_avatar.BIJna69-_rIWnz.webp",
+      "_astro/select_settings_of_avatar.CZ38VSQT_ZXUAQK.webp",
+      "_astro/select_settings_of_video_filter.CdJUoHqi_9Ma7T.webp",
+      "_astro/select_settings_of_virtual_screen.Df-gTL73_ZOHvpl.webp"
+    ]
+  },
+  "files": [],
+  "redirects": []
+}
