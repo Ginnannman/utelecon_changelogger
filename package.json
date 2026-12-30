@@ -10,7 +10,7 @@
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
-    "diff": "9.0.0",
+    "diff": "10.0.1",
     "hast-util-from-html": "2.0.3",
     "hast-util-select": "6.0.4"
   }
